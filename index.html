@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BuninNet</title>
+<link rel="stylesheet" href="style.css">
+<base target="_blank">
+</head>
+<body>
+
+<div id="chili-rain"></div>
+
+<header>
+  <div class="header-top">
+    <div>
+      <div class="logo">BUNINNET</div>
+      <div class="logo-sub">BUNIN SVYAZ</div>
+    </div>
+    <div class="online-box">
+      <div class="online-count">● Онлайн: <span id="online-count">1,847,392</span></div>
+      <div class="online-label">52 узла</div>
+    </div>
+  </div>
+  <nav class="tabs">
+    <button class="tab-btn active" onclick="window.switchTab('home')">Главная</button>
+    <button class="tab-btn" onclick="window.switchTab('servers')">Серверы</button>
+    <button class="tab-btn" onclick="window.switchTab('pricing')">Тарифы</button>
+    <button class="tab-btn" onclick="window.switchTab('business')">Бизнес</button>
+    <button class="tab-btn" onclick="window.switchTab('referral')">Рефералка</button>
+    <button class="tab-btn" onclick="window.switchTab('speed')">Скорость</button>
+    <button class="tab-btn" onclick="window.switchTab('api')">API</button>
+  </nav>
+</header>
+
+<main>
+
+<section id="tab-home" class="tab-content active-tab">
+  <div class="hero">
+    <div class="hero-emoji">🌶️</div>
+    <h1>Интернет без границ</h1>
+    <p class="hero-sub">52 сервера · WARP + Onion + Zapret · DDoS Proof</p>
+    <div class="cta-btn">Подключиться за $1</div>
+  </div>
+  <div class="app-links">
+    <div class="app-card"><div class="app-icon">🍎</div><div class="app-name">App Store</div><div class="app-action">Скачать</div></div>
+    <div class="app-card"><div class="app-icon">🤖</div><div class="app-name">Google Play</div><div class="app-action">Скачать</div></div>
+  </div>
+  <div class="quote-block">
+    <div class="quote-text">«Если ГКС хочет знать, какие мемы ты смотришь — пусть платит налог. А у нас налог 1%.»</div>
+    <div class="quote-author">— Витя Бунин</div>
+  </div>
+  <div class="features">
+    <div class="feature"><div class="feature-icon">🧅</div><div class="feature-title">Onion Layer</div><div class="feature-desc">Тройное шифрование</div></div>
+    <div class="feature"><div class="feature-icon">☁️</div><div class="feature-title">WARP Core</div><div class="feature-desc">1.1.1.1 интеграция</div></div>
+    <div class="feature"><div class="feature-icon">🛡️</div><div class="feature-title">Zapret</div><div class="feature-desc">Обход DPI</div></div>
+    <div class="feature"><div class="feature-icon">🔥</div><div class="feature-title">Anti-DDoS</div><div class="feature-desc">500 Гбит/с защита</div></div>
+  </div>
+</section>
+
+<section id="tab-servers" class="tab-content">
+  <h3 class="section-title">🌍 Статус серверов</h3>
+  <div id="servers-grid" class="servers-grid"></div>
+  <div class="servers-legend">🟢 Онлайн · 🟡 Загрузка · 🔴 Тех. работы</div>
+</section>
+
+<section id="tab-pricing" class="tab-content">
+  <h3 class="section-title">💰 Персональные тарифы</h3>
+  <div class="plans">
+    <div class="plan">
+      <div class="plan-header">
+        <div><div class="plan-name">Chili Light</div><div class="plan-desc">WARP + базовый обход · 15 стран</div></div>
+        <div class="plan-price-box"><div class="plan-price">$1</div><div class="plan-period">/мес</div></div>
+      </div>
+    </div>
+    <div class="plan plan-hot">
+      <div class="plan-badge">HOT</div>
+      <div class="plan-header">
+        <div><div class="plan-name">Chili Pro</div><div class="plan-desc">WARP + Onion + Zapret + DDoS · все 52 узла</div></div>
+        <div class="plan-price-box"><div class="plan-price">$5</div><div class="plan-period">/мес</div></div>
+      </div>
+    </div>
+    <div class="plan">
+      <div class="plan-header">
+        <div><div class="plan-name">Overlord Elite</div><div class="plan-desc">Выделенный сервер + личный IP + Orbital Reaper</div></div>
+        <div class="plan-price-box"><div class="plan-price">$50</div><div class="plan-period">/мес</div></div>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="section-title">📅 Подписка Chili Pro — чем дольше, тем дешевле</h3>
+  <div class="subs">
+    <div class="sub"><div class="sub-period">1 мес</div><div class="sub-price">$5</div><div class="sub-label">базовая цена</div></div>
+    <div class="sub"><div class="sub-period">3 мес</div><div class="sub-price">$13</div><div class="sub-discount">−13%</div></div>
+    <div class="sub"><div class="sub-period">6 мес</div><div class="sub-price">$24</div><div class="sub-discount">−20%</div></div>
+    <div class="sub"><div class="sub-period">12 мес</div><div class="sub-price">$42</div><div class="sub-discount">−30%</div></div>
+    <div class="sub sub-highlight"><div class="sub-period">3 года</div><div class="sub-price red">$108</div><div class="sub-discount">−40%</div></div>
+    <div class="sub sub-best"><div class="sub-period">5 лет</div><div class="sub-price red">$150</div><div class="sub-discount">−50%</div></div>
+  </div>
+</section>
+
+<section id="tab-business" class="tab-content">
+  <h3 class="section-title">🏢 BuninNet for Business</h3>
+  <div class="biz-plan"><div class="biz-name">Startup</div><div class="biz-desc">До 10 сотрудников · выделенный канал</div><div class="biz-price">$99 / мес</div></div>
+  <div class="biz-plan"><div class="biz-name">Enterprise</div><div class="biz-desc">До 100 сотрудников · SLA 99.99% · API доступ</div><div class="biz-price">$499 / мес</div></div>
+  <div class="biz-plan biz-best"><div class="biz-name">Overlord Corp</div><div class="biz-desc">Безлимит · личный менеджер · Orbital Reaper приоритет</div><div class="biz-price">$2,500 / мес</div></div>
+</section>
+
+<section id="tab-referral" class="tab-content">
+  <h3 class="section-title">🎁 Реферальная программа</h3>
+  <p class="ref-intro">Приведи друга — получи Chili Pro бесплатно.</p>
+  <div class="ref-list">
+    <div class="ref-row"><span>1 друг</span><span class="ref-reward">1 месяц Chili Pro</span></div>
+    <div class="ref-row"><span>2 друга</span><span class="ref-reward">2 месяца Chili Pro</span></div>
+    <div class="ref-row"><span>3 друга</span><span class="ref-reward">3 месяца Chili Pro</span></div>
+    <div class="ref-row"><span>4 друга</span><span class="ref-reward">4 месяца Chili Pro</span></div>
+    <div class="ref-row ref-row-best"><span>5 друзей</span><span class="ref-reward">6 месяцев Chili Pro 🔥</span></div>
+  </div>
+</section>
+
+<section id="tab-speed" class="tab-content">
+  <h3 class="section-title">⚡ Скоростной тест</h3>
+  <div class="speed-box">
+    <div id="speed-result" class="speed-result">--</div>
+    <div class="speed-label">мс до Бунин-Сити</div>
+    <div id="speed-bar-container" class="speed-bar-container"><div id="speed-bar" class="speed-bar"></div></div>
+    <button id="speed-btn" class="speed-btn" onclick="window.runSpeedTest()">Проверить пинг</button>
+  </div>
+  <div class="speed-note">Тест эмулирует маршрут через Orbital Reaper</div>
+</section>
+
+<section id="tab-api" class="tab-content">
+  <h3 class="section-title">🔌 API для разработчиков</h3>
+  <p class="api-intro">Интегрируй BuninNet в свои приложения. Доступ по запросу.</p>
+  <div class="api-endpoint"><div class="api-method">GET /v1/nodes</div><div class="api-desc">Список доступных узлов со статусом</div></div>
+  <div class="api-endpoint"><div class="api-method">POST /v1/connect</div><div class="api-desc">Инициализация туннеля с выбором узла</div></div>
+  <div class="api-endpoint"><div class="api-method">GET /v1/stats</div><div class="api-desc">Статистика трафика и скорости</div></div>
+  <div class="api-request"><div class="api-req-title">Запросить API-ключ</div><div class="api-req-desc">Ответ в течение 24 часов от команды Bunin Svyaz</div><div class="api-req-btn">Отправить запрос</div></div>
+  <h3 class="section-title">🗺️ Roadmap</h3>
+  <div class="roadmap">
+    <div class="road-item"><span class="road-done">✓ Q2 2026</span><span class="road-text done">Запуск BuninNet · 20 узлов</span></div>
+    <div class="road-item"><span class="road-done">✓ Q3 2026</span><span class="road-text done">Расширение до 52 узлов · V-Link интеграция</span></div>
+    <div class="road-item"><span class="road-now">→ Q4 2026</span><span class="road-text now">AI-маршрутизация · автовыбор fastest node</span></div>
+    <div class="road-item"><span class="road-future">○ Q1 2027</span><span class="road-text future">BuninNet Mesh · P2P-децентрализация</span></div>
+    <div class="road-item"><span class="road-future">○ Q3 2027</span><span class="road-text future">Квантовое шифрование · Orbital Reaper 2.0</span></div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="footer-copy">© 2026 Bunin Svyaz · Bunin City · Free Republic of Novosibirsk</div>
+  <div class="footer-party">Одобрено партией «Свободный Перец». Налог на подписку: 1%.</div>
+  <div class="footer-motto">А у меня денег многа</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
